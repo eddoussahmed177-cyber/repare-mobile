@@ -1,0 +1,14 @@
+
+# Répare Mobile
+
+> Répare Mobile est un site spécialisé dans la réparation de téléphones et smartphones à Sousse, en Tunisie. Le site présente les services de réparation d'écrans, de batteries et de connecteurs de charge.
+
+## Pages principales
+
+- [Accueil](https://repare-mobile-owkd.vercel.app/): présentation de Répare Mobile.
+- [À propos](https://repare-mobile-owkd.vercel.app/a-propos.html): informations sur le site.
+- [Réparations](https://repare-mobile-owkd.vercel.app/reparations.html): services proposés.
+- [Réparation écran](https://repare-mobile-owkd.vercel.app/reparation-ecran.html): réparation des écrans.
+- [Réparation batterie](https://repare-mobile-owkd.vercel.app/reparation-batterie.html): remplacement des batteries.
+- [Réparation charge](https://repare-mobile-owkd.vercel.app/reparation-charge.html): réparation du connecteur de charge.
+- [Contact](https://repare-mobile-owkd.vercel.app/contact.html): contacter Répare Mobile.

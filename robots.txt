@@ -1,4 +1,9 @@
+
 User-agent: *
 Allow: /
+
+Disallow: /admin.html
+Disallow: /panier.html
+Disallow: /mon-compte.html
 
 Sitemap: https://repare-mobile-owkd.vercel.app/sitemap.xml

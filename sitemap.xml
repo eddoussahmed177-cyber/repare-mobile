@@ -1,9 +1,30 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://repare-mobile-owkd.vercel.app/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://repare-mobile-owkd.vercel.app/a-propos.html</loc>
+  </url>
+  <url>
+    <loc>https://repare-mobile-owkd.vercel.app/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://repare-mobile-owkd.vercel.app/reparations.html</loc>
+  </url>
+  <url>
+    <loc>https://repare-mobile-owkd.vercel.app/reparation-ecran.html</loc>
+  </url>
+  <url>
+    <loc>https://repare-mobile-owkd.vercel.app/reparation-batterie.html</loc>
+  </url>
+  <url>
+    <loc>https://repare-mobile-owkd.vercel.app/reparation-charge.html</loc>
+  </url>
+  <url>
+    <loc>https://repare-mobile-owkd.vercel.app/autres-pannes.html</loc>
+  </url>
+
 </urlset>
